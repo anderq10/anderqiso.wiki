@@ -1,4 +1,4 @@
-Racquel Darrian
+![](http://static2.ideal.es/www/multimedia/201708/28/media/cortadas/mia-kr1H-U406555135016VD-624x550@Ideal.jpg)Racquel Darrian
 Raquel darrian.jpg
 Información personal
 Nombre de nacimiento	Kelly M. Jackson
